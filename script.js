@@ -1,7 +1,7 @@
 const videos = [
-    "Video/plantproject.mp4",
-    "Video/banan.mp4",
-    "Video/java.mp4"
+    "Video/Plantprojectcopy.mp4",
+    "Video/Banancopy.mp4",
+    "Video/Javacopy.mp4"
 ];
 
 let currentVideo = 0;
